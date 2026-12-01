@@ -15,7 +15,7 @@ I hypothesize that Version B will receive a higher average rating for likelihood
 
 ## Model, Persona, and Prompt
 
-The experiment will use one Gemini model with the same model version and settings across all trials. Each trial will take place in a fresh conversation without access to previous responses.
+The experiment will use Gemini 3.1 Flash Lite (gemini-3.1-flash-lite) with a temperature of 1.0 and all other settings at their defaults. Each trial will take place in a fresh conversation without access to previous responses.
 
 The exact prompt will be:
 
